@@ -20,8 +20,8 @@ Updated daily via GitHub Actions.
 | [create-rstack](https://www.npmjs.com/package/create-rstack) | Create a new Rstack project |
 | [create-think](https://www.npmjs.com/package/create-think) | Scaffold a new Cloudflare Think agent — npm create think |
 | [create-rsbuild](https://www.npmjs.com/package/create-rsbuild) | Create a new Rsbuild project |
-| [create-react-app](https://www.npmjs.com/package/create-react-app) | Create React apps with no build configuration. |
 | [@types/create-error](https://www.npmjs.com/package/@types/create-error) | TypeScript definitions for create-error |
+| [create-react-app](https://www.npmjs.com/package/create-react-app) | Create React apps with no build configuration. |
 | [create-tldraw](https://www.npmjs.com/package/create-tldraw) | tldraw infinite canvas SDK (create cli). |
 | [create-docusaurus](https://www.npmjs.com/package/create-docusaurus) | Create Docusaurus apps easily. |
 | [@rstackjs/create-toolkit](https://www.npmjs.com/package/@rstackjs/create-toolkit) | Create a new Rstack project |
@@ -35,18 +35,18 @@ Updated daily via GitHub Actions.
 | [@gjsify/create-app](https://www.npmjs.com/package/@gjsify/create-app) | Create a new Gjsify project |
 | [create-kora-app](https://www.npmjs.com/package/create-kora-app) | Create a new Kora.js offline-first application |
 | [@acryldev/create-blends](https://www.npmjs.com/package/@acryldev/create-blends) | Create an Acryl app: npm create @acryldev/blends@latest |
-| [create-cslug](https://www.npmjs.com/package/create-cslug) | Create a cslug app: bun create cslug <dir>. |
 | [@book000/create-ts](https://www.npmjs.com/package/@book000/create-ts) | Create book000-style TypeScript projects |
+| [create-cslug](https://www.npmjs.com/package/create-cslug) | Create a cslug app: bun create cslug <dir>. |
 | [create-disposabl-app](https://www.npmjs.com/package/create-disposabl-app) | Create a Disposabl app with Exact and Convex |
-| [create-heximon](https://www.npmjs.com/package/create-heximon) | Scaffold a new Heximon app — the `npm create heximon` front door (forwards to `heximon create`). |
 | [create-react-router](https://www.npmjs.com/package/create-react-router) | Create a new React Router app |
-| [create-amplify](https://www.npmjs.com/package/create-amplify) | create-amplify is a package for scaffolding an Amplify project by running `npm create amplify`. |
 | [create-nuxt-app](https://www.npmjs.com/package/create-nuxt-app) | Create a Nuxt app in seconds |
+| [create-heximon](https://www.npmjs.com/package/create-heximon) | Scaffold a new Heximon app — the `npm create heximon` front door (forwards to `heximon create`). |
+| [create-amplify](https://www.npmjs.com/package/create-amplify) | create-amplify is a package for scaffolding an Amplify project by running `npm create amplify`. |
 | [@vizejs/create-fresco](https://www.npmjs.com/package/@vizejs/create-fresco) | Create a Vue-native Fresco terminal application |
 | [@fluid-app/create-portal-app](https://www.npmjs.com/package/@fluid-app/create-portal-app) | Create a new Fluid portal application |
-| [@trackunit/create-iris-app-workspace](https://www.npmjs.com/package/@trackunit/create-iris-app-workspace) | The `create-iris-app-workspace` package is a cli tool extending `create-nx-workspace`. |
-| [create-parlor](https://www.npmjs.com/package/create-parlor) | Create a Parlor app: pnpm create parlor, npm create parlor, yarn create parlor, bun create parlor |
+| [create-mud](https://www.npmjs.com/package/create-mud) | Create a new MUD project |
 | [create-tern](https://www.npmjs.com/package/create-tern) | Create a Tern app: npm create tern@latest |
+| [@trackunit/create-iris-app-workspace](https://www.npmjs.com/package/@trackunit/create-iris-app-workspace) | The `create-iris-app-workspace` package is a cli tool extending `create-nx-workspace`. |
 
 ## 📚 Full List
 
