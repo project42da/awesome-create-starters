@@ -18,8 +18,8 @@ Updated daily via GitHub Actions.
 | [@types/create-react-class](https://www.npmjs.com/package/@types/create-react-class) | TypeScript definitions for create-react-class |
 | [@types/create-hmac](https://www.npmjs.com/package/@types/create-hmac) | TypeScript definitions for create-hmac |
 | [create-rstack](https://www.npmjs.com/package/create-rstack) | Create a new Rstack project |
-| [create-think](https://www.npmjs.com/package/create-think) | Scaffold a new Cloudflare Think agent — npm create think |
 | [create-rsbuild](https://www.npmjs.com/package/create-rsbuild) | Create a new Rsbuild project |
+| [create-think](https://www.npmjs.com/package/create-think) | Scaffold a new Cloudflare Think agent — npm create think |
 | [@types/create-error](https://www.npmjs.com/package/@types/create-error) | TypeScript definitions for create-error |
 | [create-docusaurus](https://www.npmjs.com/package/create-docusaurus) | Create Docusaurus apps easily. |
 | [create-react-app](https://www.npmjs.com/package/create-react-app) | Create React apps with no build configuration. |
@@ -37,16 +37,16 @@ Updated daily via GitHub Actions.
 | [@book000/create-ts](https://www.npmjs.com/package/@book000/create-ts) | Create book000-style TypeScript projects |
 | [create-react-router](https://www.npmjs.com/package/create-react-router) | Create a new React Router app |
 | [create-resuxjs](https://www.npmjs.com/package/create-resuxjs) | Create a Resux app. |
+| [create-tern](https://www.npmjs.com/package/create-tern) | Create a Tern app: npm create tern@latest |
 | [create-cslug](https://www.npmjs.com/package/create-cslug) | Create a cslug app: bun create cslug <dir>. |
 | [@gjsify/create-app](https://www.npmjs.com/package/@gjsify/create-app) | Create a new Gjsify project |
+| [create-nuxt-app](https://www.npmjs.com/package/create-nuxt-app) | Create a Nuxt app in seconds |
 | [create-objectstack](https://www.npmjs.com/package/create-objectstack) | Create a new ObjectStack project — npx create-objectstack |
 | [create-amplify](https://www.npmjs.com/package/create-amplify) | create-amplify is a package for scaffolding an Amplify project by running `npm create amplify`. |
-| [create-nuxt-app](https://www.npmjs.com/package/create-nuxt-app) | Create a Nuxt app in seconds |
 | [create-remix](https://www.npmjs.com/package/create-remix) | Create a new Remix app |
 | [create-foldkit-app](https://www.npmjs.com/package/create-foldkit-app) | Create Foldkit applications |
 | [@vizejs/create-fresco](https://www.npmjs.com/package/@vizejs/create-fresco) | Create a Vue-native Fresco terminal application |
 | [@agoric/create-dapp](https://www.npmjs.com/package/@agoric/create-dapp) | Create an Agoric Javascript smart contract application |
-| [create-tern](https://www.npmjs.com/package/create-tern) | Create a Tern app: npm create tern@latest |
 
 ## 📚 Full List
 
